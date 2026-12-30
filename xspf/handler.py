@@ -645,7 +645,7 @@ class PlaylistHandler:
                     continue
 
                 # No duplicate folder entries:
-                if folder.name in list({s_dir.name for s_dir in selected_dirs}):
+                if folder.name in set({s_dir.name for s_dir in selected_dirs}):
                     continue
 
                 selected_dirs.append(folder)
